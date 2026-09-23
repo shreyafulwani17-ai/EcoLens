@@ -1,0 +1,93 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>EcoLens-Track Your Footprint </title>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <header>
+            <h1>EcoLens</h1>
+            <a href = "index.html" class = "back-home">Back to Home</a>
+        </header>
+        <main>
+            <section class = "tracker-intro">
+                <h2>Carbon Footprint Tracker</h2>
+                <p>
+                    Track your daily activities and understand your environmental impact.
+                </p>
+            </section>
+
+            <section class = "tracker-options">
+                <div class = "tracker-card">
+                    <h3>Travel</h3> 
+                    <p>Track carbon emissions from your transportation.</p>
+                    <p>
+                        Emission:
+                        <span id="travel-emission">0.00</span> kg CO₂e
+                    </p>
+                
+
+                    <a href = "travel.html">
+                        <button>Track Travel</button>
+                    </a>
+                </div>
+
+                <div class="tracker-card">
+                    <h3>Electricity</h3>
+                    <p>Track carbon emissions from your electricity usage.</p>
+                    <p>
+                        Emission:
+                        <span id="electricity-emission">0.00</span> kg CO₂e
+                    </p>
+                
+                    <a href = "electricity.html">
+                        <button>Track Electricity</button>
+                    </a>
+                </div>
+
+                <div class="tracker-card">
+                    <h3>Shopping</h3>
+                    <p>Track the environmental impact of your purchases.</p>
+                    <p>
+                        Emission:
+                        <span id="shopping-emission">0.00</span> kg CO₂e
+                    </p>
+                
+                    <a href = "shopping.html">
+                        <button>Track Shopping</button> 
+                    </a>
+                </div>
+
+                <div class="tracker-card">
+                    <h3>Food</h3>
+                    <p>Track the environmental impact of the food you are eating.</p>
+                    <p>
+                        Emission:
+                        <span id="food-emission">0.00</span> kg CO₂e
+                    </p>
+                
+                    <a href = "food.html">
+                        <button>Track Food</button>
+                    </a>
+                </div>
+            </section>
+
+                <div class="total-emission">
+                    <h3>Total Carbon Emission</h2>
+                    <p><span id="total-emission">0.00</span> kg CO₂e</p>
+                </div>
+
+                <section class="emission-records-section">
+                    <h2>My Emission Records</h2>
+                
+                    <div id="emission-records"></div>
+                </section>
+            
+        </main>
+
+        <script src="auth.js"></script>
+        <script src = "tracker.js"></script>
+    </body>
+</html>
+
+>

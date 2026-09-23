@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoLens - Travel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>EcoLens</h1>
+        <a href="tracker.html" class="back-home">Back to Tracker</a>
+    </header>
+
+    <main>
+        <section class="travel-intro">
+            <h2>Travel Activity</h2>
+            <p>Enter your travel details to estimate your carbon emissions.</p>
+        </section>
+
+        <section class="travel-form">
+            <div class="form-group">
+                <label for="transport">Mode of Transport</label>
+        
+                <select id="transport" name="transport">
+                    <option value="">Select transport</option>
+                    <option value="car">Car</option>
+                    <option value="bus">Bus</option>
+                    <option value="train">Train</option>
+                    <option value="motorcycle">Motorcycle</option>
+                    <option value="scooter">Scooter</option>
+                    <option value="bicycle">Bicycle</option>
+                    <option value="walking">Walking</option>
+                </select>
+
+                <div id="passenger-container"></div>
+                
+            </div>
+            
+
+            <div class="form-group">
+                <label for="distance">Distance Travelled</label>
+                <input
+                    type="number"
+                    id="distance"
+                    name="distance"
+                    placeholder="Enter distance"
+                    onwheel="this.blur()" 
+                >
+                <span>km</span>
+            </div>
+            
+            <div class="form-group">
+                <label for="frequency">Frequency</label>
+            
+                <select id="frequency" name="frequency">
+                    <option value="">Select frequency</option>
+                    <option value="daily">Daily</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="monthly">Monthly</option>
+                    <option value="occasionally">Occasionally</option>
+                </select>
+
+                <div id="occasional-container"></div>
+
+
+                <button type="button" id = "calculate-btn">Calculate Emissions</button>
+
+                <div id="travel-result"></div>
+            </div>
+        
+        </section>
+    
+    </main>
+
+    <script src="auth.js"></script>
+    <script src = "travel.js"></script>
+
+</body>
+</html>

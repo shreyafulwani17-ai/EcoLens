@@ -1,0 +1,33 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>EcoLens - Electricity</title>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <header>
+            <h1>EcoLens</h1>
+            <a href = "tracker.html" class = "back-home">Back to Tracker</a>
+        </header>
+
+        <main>
+            <section class = "electricity-intro">
+                <h2>Electricity Consumption</h2>
+                <p>Track the electricity used by
+                    your appliances.</p>
+                <button id = "add-appliances">Add Appliances</button>
+            </section>
+
+            <section>
+                <div id = "appliance-container"></div>
+                <button id = "calculate-electricity">Calculate emission</button>
+                <div id="electricity-result"></div>
+            </section>
+
+
+        </main>
+
+        <script src="auth.js"></script>
+        <script src = "electricity.js"></script>
+    </body>
+</html>
